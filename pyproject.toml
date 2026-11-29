@@ -18,7 +18,7 @@ dbt = ["dbt-snowflake>=1.12.3,<2", "dbt-core>=1.12.6,<2"]
 target = [
     "snowflake-target",
     "pytest>=9.2.0,<10",
-    "pyyaml>=6.0.3",
+    "pyyaml>=6.0.4",
 ]
 
 [tool.uv]
